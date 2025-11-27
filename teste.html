@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="relogio.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio Estilo Matrix</title>
+</head>
+
+<body>
+
+    <div id="nomeUsuario"></div>
+    <div id="saudacao"></div>
+    <div id="relogio"></div>
+
+    <script>
+        alert("Bem-vindo!");
+
+        let nome = prompt("Digite seu nome:");
+        document.getElementById("nomeUsuario").innerHTML = nome;
+
+        function atualizarRelogio() {
+            let agora = new Date();
+            let h = agora.getHours();
+            let m = agora.getMinutes();
+            let s = agora.getSeconds();
+
+            if (m < 10) m = "0" + m;
+            if (s < 10) s = "0" + s;
+
+            document.getElementById("relogio").innerHTML = h + ":" + m + ":" + s;
+
+            let mensagem = "";
+
+            if (h < 6) {
+                mensagem = "Boa madrugada, " + nome;
+            } else if (h < 12) {
+                mensagem = "Bom dia, " + nome;
+            } else if (h < 18) {
+                mensagem = "Boa tarde, " + nome;
+            } else {
+                mensagem = "Boa noite, " + nome;
+            }
+
+            document.getElementById("saudacao").innerHTML = mensagem;
+        }
+
+        setInterval(atualizarRelogio, 1000);
+        atualizarRelogio();
+    </script>
+
+</body>
+</html>
+</body>
+</html>

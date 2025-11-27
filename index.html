@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+
+        alert("Bem vindo!");
+let nome = prompt("Digite seu nome:");
+document.write("Olá, " + nome + "<br>");
+let hora = prompt("Digite a hora (0 a 23h):");
+if (hora >= 6 && hora < 12) {
+    document.write("Bom dia!<br>");
+}
+else if (hora >= 13 && hora <= 18) {
+    document.write("Boa tarde!<br>");
+}
+else if (hora >= 19 && hora <= 23) {
+    document.write("Boa noite!<br>");
+}
+else if (hora >= 0 && hora <= 5) {
+    document.write("Boa madrugada!<br>");
+}
+else {
+    document.write("Horário inválido!");
+}
+
+    </script> 
+</body>
+</html>

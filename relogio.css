@@ -1,0 +1,27 @@
+ body {
+            background: black;
+            color: #00ff00;
+            font-family: "Courier New", monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+            margin: 0;
+        }
+
+        #nomeUsuario {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        #saudacao {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        #relogio {
+            font-size: 50px;
+            letter-spacing: 5px;
+        }
